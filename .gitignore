@@ -112,5 +112,5 @@ ehthumbs.db
 .DS_Store
 
 # folder for the JSON data blobs
-Json_Data/*
+Json_Data/*.json
 !Json_Data/.gitkeep
